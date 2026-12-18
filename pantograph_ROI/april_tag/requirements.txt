@@ -1,0 +1,4 @@
+ds_msp
+pupil_apriltags
+opencv-python
+numpy

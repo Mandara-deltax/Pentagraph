@@ -1,0 +1,16 @@
+# Inputs
+input/
+models/
+output/
+calib_path/
+calib_path_v2/
+detections/
+*.npz
+detection/
+aprilgrid_output/
+aprilgrid_output1/
+OnlinefR/
+apriltag/
+*.jpg
+*.png
+
